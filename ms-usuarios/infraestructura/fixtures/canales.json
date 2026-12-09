@@ -1,0 +1,6 @@
+[
+  {"model": "infraestructura.canal", "pk": 1, "fields": {"nombre": "Canal Madre La Esperanza", "tipo": "PRINCIPAL", "canal_padre": null, "caudal_max_lps": "1200.00", "activo": true}},
+  {"model": "infraestructura.canal", "pk": 2, "fields": {"nombre": "Lateral L-1 San Pedro", "tipo": "LATERAL", "canal_padre": 1, "caudal_max_lps": "400.00", "activo": true}},
+  {"model": "infraestructura.canal", "pk": 3, "fields": {"nombre": "Lateral L-2 Santa Rosa", "tipo": "LATERAL", "canal_padre": 1, "caudal_max_lps": "350.00", "activo": true}},
+  {"model": "infraestructura.canal", "pk": 4, "fields": {"nombre": "Sublateral SL-1.1 El Molino", "tipo": "SUBLATERAL", "canal_padre": 2, "caudal_max_lps": "120.00", "activo": true}}
+]
